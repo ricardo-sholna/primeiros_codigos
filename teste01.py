@@ -4,5 +4,11 @@ name = input("digite seu nome: ")
 print("ola" + name)
 
 #texto formatado → interpolar 
-print(f"ola novamente" {name!})
+print(f"ola novamente {name}! ")
+
+idade = int (input("qual a sua idade? "))
+
+print (idade + 10)
+
+
                     
